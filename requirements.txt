@@ -1,0 +1,5 @@
+# RAG Day 1 - Dependências
+# Instalação: pip install -r requirements.txt
+
+openai>=1.0.0        # SDK oficial da OpenAI
+python-dotenv>=1.0.0 # Carregar variáveis de ambiente
